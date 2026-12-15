@@ -4,7 +4,7 @@
 --------------------------------------------------------------------------
 -- Q1. Add a new guest to the database.
 INSERT INTO guests (first_name, last_name, email, phone, country)
-VALUES ('Chloe', 'Martin', 'chloe.m@mail.example', '+33-4-5550', 'France');
+VALUES ('Butter', 'Scotch', 'butter.g@mail.example', '+33-4-5550', 'France');
 
 -- Q2. Create a booking for the new guest (Chloe) in a Suite room.
 INSERT INTO bookings (guest_id, room_id, check_in, check_out, num_guests)
@@ -32,8 +32,7 @@ SELECT first_name, last_name, email
 FROM guests
 WHERE country = 'Germany';
 
--- Q6. Find rooms available between 20 and 24 December 2026.
--- Excludes rooms under maintenance and rooms with overlapping bookings.
+-- Q6. Find rooms available between 20 and 24 December 2026 excluding rooms under maintenance and rooms with overlapping bookings.
 SELECT room_number
 FROM rooms
 WHERE status = 'available'
